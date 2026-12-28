@@ -1,0 +1,12 @@
+# Compiled object and executable files
+*.o
+*.out
+/di
+/isp
+/lsp
+/ocp
+/srp
+
+# Common build directories
+/build/
+/cmake-build-*/
