@@ -8,7 +8,7 @@ public:
   virtual ~Bird() = default;
 };
 
-// LSP: only birds that support the Flyable contract implement this capability.
+// LSP: a subtype should work anywhere its parent type is expected.
 class Flyable
 {
 public:
